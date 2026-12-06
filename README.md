@@ -4,10 +4,8 @@ A [Solarized](https://ethanschoonover.com/solarized/) port of VS Code's built-in
 
 It keeps the layout and structure of the 2026 theme (a darker editor framed by lighter sidebars and panels, borders, overlays and a single accent color) and redraws every color with the 16-color Solarized palette. The syntax colors follow Solarized's canonical choices where they're well known (green keywords, cyan strings, yellow types, blue functions) and use the palette's remaining colors for the distinctions modern themes make: constants vs. strings, parameters vs. variables, and components vs. HTML tags.
 
-<!-- Screenshots: add images/dark.png and images/light.png, then uncomment.
 ![Solarized 2026 Dark](images/dark.png)
 ![Solarized 2026 Light](images/light.png)
--->
 
 ## Variants
 
