@@ -1,13 +1,18 @@
 {
 	"name": "solarized-2026",
-	"author": "adamdotjs",
+	"displayName": "Solarized 2026",
+	"description": "A modern port of Solarized for VSCode",
+	"icon": "images/icon.png",
+	"galleryBanner": {
+		"color": "#002b36",
+		"theme": "dark"
+	},
+	"version": "0.0.1",
+	"publisher": "avidworks",
 	"repository": {
 		"type": "git",
 		"url": "https://github.com/adamdotjs/solarized-2026"
 	},
-	"displayName": "Solarized 2026",
-	"description": "A modern port of Solarized for VSCode",
-	"version": "0.0.1",
 	"engines": {
 		"vscode": "^1.149.0"
 	},

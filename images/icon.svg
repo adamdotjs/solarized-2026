@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs><clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath></defs>
+  <g clip-path="url(#tile)">
+    <rect width="256" height="256" fill="#fdf6e3"/>
+    <polygon points="0,0 256,0 0,256" fill="#002b36"/>
+  </g>
+  <rect x="8.75" y="8.75" width="238.5" height="238.5" rx="51.5" fill="none" stroke="#93a1a1" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M105.21,61.81 A70,70 0 0 1 150.79,61.81" stroke="#b58900" stroke-width="24" fill="none" stroke-linecap="butt"/><path d="M158.69,65.08 A70,70 0 0 1 190.92,97.31" stroke="#cb4b16" stroke-width="24" fill="none" stroke-linecap="butt"/><path d="M194.19,105.21 A70,70 0 0 1 194.19,150.79" stroke="#dc322f" stroke-width="24" fill="none" stroke-linecap="butt"/><path d="M190.92,158.69 A70,70 0 0 1 158.69,190.92" stroke="#d33682" stroke-width="24" fill="none" stroke-linecap="butt"/><path d="M150.79,194.19 A70,70 0 0 1 105.21,194.19" stroke="#6c71c4" stroke-width="24" fill="none" stroke-linecap="butt"/><path d="M97.31,190.92 A70,70 0 0 1 65.08,158.69" stroke="#268bd2" stroke-width="24" fill="none" stroke-linecap="butt"/><path d="M61.81,150.79 A70,70 0 0 1 61.81,105.21" stroke="#2aa198" stroke-width="24" fill="none" stroke-linecap="butt"/><path d="M65.08,97.31 A70,70 0 0 1 97.31,65.08" stroke="#859900" stroke-width="24" fill="none" stroke-linecap="butt"/>
+  <circle cx="128" cy="128" r="38" fill="#002b36"/>
+  <path d="M101.13,154.87 A38,38 0 0 1 154.87,101.13 Z" fill="#fdf6e3"/>
+  
+</svg>
