@@ -1,0 +1,30 @@
+{
+	"name": "solarized-2026",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/adamdotjs/solarized-2026"
+	},
+	"displayName": "Solarized 2026",
+	"description": "A modern port of Solarized for VSCode",
+	"version": "0.0.1",
+	"engines": {
+		"vscode": "^1.149.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Solarized 2026 Dark",
+				"uiTheme": "vs-dark",
+				"path": "./themes/solarized-2026-dark.json"
+			},
+			{
+				"label": "Solarized 2026 Light",
+				"uiTheme": "vs",
+				"path": "./themes/solarized-2026-light.json"
+			}
+		]
+	}
+}
