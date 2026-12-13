@@ -1,13 +1,13 @@
 {
-	"name": "solarized-2026",
-	"displayName": "Solarized 2026",
+	"name": "theme-solarized-2026",
+	"displayName": "Solarized 2026 Theme",
 	"description": "A modern port of Solarized for VSCode",
 	"icon": "images/icon.png",
 	"galleryBanner": {
 		"color": "#002b36",
 		"theme": "dark"
 	},
-	"version": "0.0.1",
+	"version": "1.0.0",
 	"publisher": "avidworks",
 	"repository": {
 		"type": "git",
